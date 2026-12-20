@@ -1,0 +1,23 @@
+
+{
+  "name": "phishguard",
+  "version": "1.0.0",
+  "description": "Browser extension for detecting suspicious and phishing URLs",
+  "main": "scripts/detector.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "punycode": "^2.3.1",
+    "tldts": "^7.6.10"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  },
+  "keywords": [
+    "cybersecurity",
+    "phishing-detection",
+    "browser-extension"
+  ],
+  "license": "MIT"
+}

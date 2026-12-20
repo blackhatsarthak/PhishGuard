@@ -1,0 +1,21 @@
+
+{
+    "manifest_version": 3,
+    "name": "PhishGuard",
+    "version": "1.0.0",
+    "description": "Detects suspicious and potentially phishing URLs.",
+
+    "permissions": [
+        "tabs",
+        "storage"
+    ],
+
+    "background": {
+        "service_worker": "scripts/background.js"
+    },
+
+    "action": {
+        "default_popup": "popup/popup.html",
+        "default_title": "PhishGuard"
+    }
+}

@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhishGuard</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="header">
+            <div class="brand">
+                <div class="brand-icon">P</div>
+
+                <div class="brand-info">
+                    <h1>PhishGuard</h1>
+                    <p>WEB SECURITY</p>
+                </div>
+            </div>
+
+            <div class="protection-indicator">
+                <span class="status-dot"></span>
+                <span>Active</span>
+            </div>
+        </header>
+
+        <section class="website-section">
+            <div class="section-heading">
+                <span class="section-label">CURRENT WEBSITE</span>
+                <span class="live-indicator">LIVE</span>
+            </div>
+
+            <p id="current-url" class="website-url">
+                Checking website...
+            </p>
+        </section>
+
+        <section class="security-section">
+
+            <div class="section-heading">
+                <span class="section-label">SECURITY ASSESSMENT</span>
+            </div>
+
+            <div class="security-card">
+                <div class="security-info">
+                    <p class="security-caption">Website status</p>
+                    <p id="security-status" class="security-status">
+                        Waiting for URL analysis...
+                    </p>
+                </div>
+
+                <div class="shield-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path
+                            d="M12 3L19 6V11.5C19 16.2 16 19.5 12 21C8 19.5 5 16.2 5 11.5V6L12 3Z"
+                            stroke="currentColor"
+                            stroke-width="1.7"
+                            stroke-linejoin="round"
+                        />
+                        <path
+                            d="M9 12L11 14L15 10"
+                            stroke="currentColor"
+                            stroke-width="1.7"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                        />
+                    </svg>
+                </div>
+            </div>
+
+            <div class="detection-section">
+                <div class="detection-heading">
+                    <span class="section-label">DETECTION DETAILS</span>
+                </div>
+
+                <ul id="detection-reasons" class="detection-list">
+                    <li>No analysis available</li>
+                </ul>
+            </div>
+
+        </section>
+
+        <footer class="footer">
+            <span>PhishGuard Security Engine</span>
+            <span>v1.0.0</span>
+        </footer>
+
+    </main>
+
+    <script src="../lib/index.umd.min.js"></script>
+    <script src="../lib/punycode.bundle.js"></script>
+    <script src="../scripts/detector.js"></script>
+    <script src="popup.js"></script>
+
+</body>
+</html>

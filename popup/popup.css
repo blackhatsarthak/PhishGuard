@@ -1,0 +1,362 @@
+
+/* =========================================
+   PHISHGUARD - MILITARY OPERATIONS THEME
+   Popup Interface | Version 1.0.0
+========================================= */
+
+:root {
+    --bg: #171D1A;
+    --panel: #252C27;
+    --panel-deep: #1E2520;
+
+    --olive: #465344;
+    --olive-light: #596953;
+
+    --brass: #B69A68;
+    --brass-soft: #D0B989;
+
+    --red: #A94440;
+    --red-light: #D77B72;
+
+    --amber: #D29B50;
+
+    --text: #E6E8DF;
+    --muted: #A6ADA1;
+    --dim: #788276;
+
+    --border: #39443A;
+}
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BASE */
+
+html {
+    background: var(--bg);
+}
+
+body {
+    width: 360px;
+    min-height: 340px;
+
+    background:
+        radial-gradient(
+            ellipse at top,
+            #30392F 0%,
+            transparent 65%
+        ),
+        var(--bg);
+
+    color: var(--text);
+
+    font-family:
+        "Segoe UI",
+        Arial,
+        sans-serif;
+
+    -webkit-font-smoothing: antialiased;
+}
+
+.container {
+    padding: 21px;
+}
+
+/* HEADER */
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding-bottom: 18px;
+    margin-bottom: 20px;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.brand-icon {
+    width: 37px;
+    height: 37px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 7px;
+
+    background: var(--olive);
+    border: 1px solid var(--olive-light);
+
+    color: var(--brass-soft);
+
+    font-family: Georgia, serif;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.brand-info h1 {
+    color: var(--text);
+
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-weight: 600;
+
+    letter-spacing: 0.3px;
+}
+
+.brand-info p {
+    margin-top: 4px;
+
+    color: var(--brass);
+
+    font-size: 8px;
+    font-weight: 700;
+
+    letter-spacing: 1.2px;
+}
+
+/* PROTECTION INDICATOR */
+
+.protection-indicator {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    padding: 7px 9px;
+
+    border: 1px solid #465344;
+    border-radius: 5px;
+
+    background: #252F27;
+
+    color: #A9B99A;
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+
+    background: #849A70;
+    box-shadow: 0 0 8px #849A7055;
+}
+
+/* SECTION HEADINGS */
+
+.section-heading,
+.detection-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 10px;
+}
+
+.section-label {
+    color: var(--brass);
+
+    font-size: 9px;
+    font-weight: 750;
+
+    letter-spacing: 1.2px;
+}
+
+.live-indicator {
+    color: #A9B99A;
+
+    font-size: 9px;
+    font-weight: 800;
+
+    letter-spacing: 1px;
+}
+
+/* CURRENT WEBSITE */
+
+.website-section {
+    margin-bottom: 19px;
+}
+
+.website-url {
+    padding: 12px;
+
+    border: 1px solid var(--border);
+    border-radius: 6px;
+
+    background: var(--panel);
+
+    color: #D2D7CC;
+
+    font-family: Consolas, monospace;
+    font-size: 10px;
+    line-height: 1.7;
+
+    overflow-wrap: anywhere;
+}
+
+/* SECURITY ASSESSMENT */
+
+.security-section {
+    margin-bottom: 18px;
+}
+
+.security-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px;
+
+    border: 1px solid var(--border);
+    border-radius: 7px;
+
+    background: var(--panel);
+}
+
+.security-info {
+    min-width: 0;
+}
+
+.security-caption {
+    margin-bottom: 7px;
+
+    color: var(--muted);
+
+    font-size: 10px;
+    letter-spacing: 0.4px;
+}
+
+.security-status {
+    color: var(--muted);
+
+    font-size: 12px;
+    font-weight: 700;
+
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.security-status.low-risk {
+    color: #A9B99A;
+}
+
+.security-status.suspicious {
+    color: var(--amber);
+}
+
+.security-status.high-risk {
+    color: var(--red-light);
+}
+
+/* SHIELD ICON */
+
+.shield-icon {
+    width: 39px;
+    height: 39px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+    margin-left: 10px;
+
+    border-radius: 7px;
+
+    background: #354235;
+    border: 1px solid #465344;
+
+    color: var(--brass-soft);
+}
+
+.shield-icon svg {
+    width: 23px;
+    height: 23px;
+}
+
+/* DETECTION DETAILS */
+
+.detection-section {
+    margin-top: 18px;
+}
+
+.detection-list {
+    list-style: none;
+
+    padding: 12px;
+
+    border: 1px solid var(--border);
+    border-radius: 6px;
+
+    background: var(--panel);
+}
+
+.detection-list li {
+    position: relative;
+
+    padding-left: 15px;
+    margin-bottom: 9px;
+
+    color: #C4CBC0;
+
+    font-size: 10px;
+    line-height: 1.7;
+
+    overflow-wrap: anywhere;
+}
+
+.detection-list li:last-child {
+    margin-bottom: 0;
+}
+
+.detection-list li::before {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    top: 7px;
+
+    width: 5px;
+    height: 5px;
+
+    border-radius: 50%;
+
+    background: var(--brass);
+}
+
+/* FOOTER */
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding-top: 14px;
+    margin-top: 19px;
+
+    border-top: 1px solid var(--border);
+
+    color: var(--dim);
+
+    font-size: 9px;
+    font-weight: 600;
+
+    letter-spacing: 0.3px;
+}

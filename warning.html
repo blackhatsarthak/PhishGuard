@@ -1,0 +1,290 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#171D1A">
+
+    <title>Security Operations | PhishGuard</title>
+
+    <link rel="stylesheet" href="warning.css">
+</head>
+
+<body>
+
+    <main class="operations-centre">
+
+        <!-- COMMAND HEADER -->
+
+        <header class="command-header">
+
+            <div class="brand">
+
+                <div class="brand-icon">P</div>
+
+                <div class="brand-info">
+                    <h1>PHISHGUARD</h1>
+                    <p>SECURITY OPERATIONS DIVISION</p>
+                </div>
+
+            </div>
+
+            <div class="command-identity">
+                <span class="command-label">MILITARY OPERATIONS CENTRE</span>
+                <span class="command-subtitle">CYBER THREAT MONITORING UNIT</span>
+            </div>
+
+            <div class="system-indicator">
+                <span class="system-dot"></span>
+                <span>SYSTEM ACTIVE</span>
+            </div>
+
+        </header>
+
+
+        <!-- OPERATIONAL STATUS -->
+
+        <section class="operations-status">
+
+            <div class="status-item">
+                <span class="status-label">SYSTEM STATUS</span>
+                <span class="status-value">OPERATIONAL</span>
+            </div>
+
+            <div class="status-item">
+                <span class="status-label">DETECTION ENGINE</span>
+                <span class="status-value">ACTIVE</span>
+            </div>
+
+            <div class="status-item">
+                <span class="status-label">SECURITY EVENT</span>
+                <span class="status-value alert-value">THREAT DETECTED</span>
+            </div>
+
+            <div class="status-item">
+                <span class="status-label">ASSESSMENT</span>
+                <span class="status-value">COMPLETED</span>
+            </div>
+
+        </section>
+
+
+        <!-- MAIN THREAT ALERT -->
+
+        <section class="incident-panel">
+
+            <div class="incident-heading">
+
+                <div>
+                    <p class="eyebrow">SECURITY INCIDENT / ACTIVE ALERT</p>
+                    <h2>Potential Security Threat Detected</h2>
+                </div>
+
+                <span class="incident-badge">REVIEW REQUIRED</span>
+
+            </div>
+
+            <p class="incident-description">
+                PhishGuard has identified suspicious characteristics
+                associated with the requested website. Access has been
+                temporarily restricted pending your decision.
+            </p>
+
+        </section>
+
+
+        <!-- MONITORING DISPLAY GRID -->
+
+        <section class="monitor-grid">
+
+
+            <!-- TARGET INTELLIGENCE MONITOR -->
+
+            <article class="monitor-panel target-panel">
+
+                <div class="monitor-heading">
+
+                    <div>
+                        <span class="monitor-index">01</span>
+                        <h3>TARGET INTELLIGENCE</h3>
+                    </div>
+
+                    <span class="monitor-status">UNDER REVIEW</span>
+
+                </div>
+
+                <div class="monitor-content">
+
+                    <p class="data-label">DESTINATION URL</p>
+
+                    <div class="target-display">
+                        <p id="website-url">
+                            Loading website address...
+                        </p>
+                    </div>
+
+                    <div class="target-classification">
+
+                        <div>
+                            <span class="data-label">TARGET TYPE</span>
+                            <p>WEB DESTINATION</p>
+                        </div>
+
+                        <div>
+                            <span class="data-label">VERIFICATION</span>
+                            <p class="unverified">UNVERIFIED</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- THREAT ASSESSMENT MONITOR -->
+
+            <article class="monitor-panel assessment-panel">
+
+                <div class="monitor-heading">
+
+                    <div>
+                        <span class="monitor-index">02</span>
+                        <h3>THREAT ASSESSMENT</h3>
+                    </div>
+
+                    <span class="monitor-status">ANALYSIS</span>
+
+                </div>
+
+                <div class="monitor-content">
+
+                    <p class="data-label">DETECTED RISK CLASSIFICATION</p>
+
+                    <div class="risk-display">
+
+                        <p id="risk-score">
+                            Calculating risk...
+                        </p>
+
+                    </div>
+
+                    <p class="assessment-note">
+                        Classification based on suspicious URL characteristics.
+                    </p>
+
+                    <div class="assessment-footer">
+                        <span>ANALYSIS ENGINE</span>
+                        <span>PHISHGUARD v1.0.0</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- DETECTION INTELLIGENCE MONITOR -->
+
+            <article class="monitor-panel intelligence-panel">
+
+                <div class="monitor-heading">
+
+                    <div>
+                        <span class="monitor-index">03</span>
+                        <h3>DETECTION INTELLIGENCE</h3>
+                    </div>
+
+                    <span class="monitor-status">INDICATORS</span>
+
+                </div>
+
+                <div class="monitor-content">
+
+                    <p class="data-label">IDENTIFIED SUSPICIOUS CHARACTERISTICS</p>
+
+                    <ul id="detection-reasons">
+                        <li>Loading detection report...</li>
+                    </ul>
+
+                </div>
+
+            </article>
+
+
+            <!-- RESPONSE MONITOR -->
+
+            <article class="monitor-panel response-panel">
+
+                <div class="monitor-heading">
+
+                    <div>
+                        <span class="monitor-index">04</span>
+                        <h3>OPERATIONAL RESPONSE</h3>
+                    </div>
+
+                    <span class="monitor-status">USER DECISION</span>
+
+                </div>
+
+                <div class="monitor-content">
+
+                    <div class="recommendation">
+
+                        <span class="recommendation-label">
+                            SECURITY RECOMMENDATION
+                        </span>
+
+                        <p>
+                            Leaving this website is recommended unless
+                            you can independently verify its legitimacy.
+                        </p>
+
+                    </div>
+
+                    <div class="actions">
+
+                        <button id="go-back" type="button">
+                            <span class="button-icon">←</span>
+                            RETURN TO SAFETY
+                        </button>
+
+                        <button id="continue" type="button">
+                            CONTINUE ANYWAY
+                        </button>
+
+                    </div>
+
+                    <p class="disclaimer">
+                        Proceeding may expose you to phishing or other
+                        online risks. Continue only if you understand
+                        the potential consequences.
+                    </p>
+
+                </div>
+
+            </article>
+
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer class="command-footer">
+
+            <span>PHISHGUARD SECURITY OPERATIONS</span>
+
+            <span>THREAT MONITORING SYSTEM · VERSION 1.0.0</span>
+
+        </footer>
+
+    </main>
+
+
+    <script src="warning.js"></script>
+
+</body>
+
+</html>
